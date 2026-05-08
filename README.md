@@ -18,6 +18,7 @@ Permite administrar productos, clientes y ventas, incluyendo control de stock, c
 * **Lombok**
 * **IntelliJ IDEA 2026.1.1**
 * **WampServer 3.3.0**
+* **Docker**
 
 ---
 
@@ -174,14 +175,4 @@ Permite administrar productos, clientes y ventas, incluyendo control de stock, c
 * Persistencia con JPA / Hibernate
 * Control automático de stock en operaciones de venta
 * Endpoints orientados a lógica de negocio
-
----
-
-# Próximas mejoras
-
-* Validaciones avanzadas
-* Manejo global de excepciones
-* Documentación con Swagger / OpenAPI
-* Dockerización
-* Tests unitarios e integración
-
+* Contenerización con Docker para despliegue y ejecución del entorno
