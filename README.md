@@ -121,10 +121,76 @@ Permite administrar productos, clientes y ventas, incluyendo control de stock, c
 
 ## Requisitos previos
 
-* Java 25
-* MySQL 8.0.33
+* Java
 * Maven
-* IntelliJ IDEA
+* Docker
+* Docker Compose
+* IntelliJ IDEA (opcional)
+
+# Docker
+
+---
+
+# Ejecución con Docker
+
+El proyecto se encuentra completamente dockerizado utilizando Docker Compose.
+
+## Levantar el entorno
+
+```bash
+docker compose up --build
+```
+
+Esto iniciará:
+
+* API REST Spring Boot
+* Base de datos MySQL
+
+---
+
+## Puertos utilizados
+
+| Servicio | Puerto |
+|----------|---------|
+| API REST | 8080 |
+| MySQL | 3307 |
+
+---
+
+## Acceso a la API
+
+```text
+http://localhost:8080
+```
+
+Ejemplo:
+
+```text
+http://localhost:8080/ventas
+```
+
+---
+
+## Importación de base de datos
+
+Se puede importar una base de datos `.sql` directamente al contenedor MySQL mediante:
+
+```bash
+docker cp bazar.sql pruebatecnicabaza-bazar-1:/backup.sql
+```
+
+Luego:
+
+```bash
+docker exec -it pruebatecnicabaza-bazar-1 bash
+```
+
+Y finalmente:
+
+```bash
+mysql -u root -p bazar < /backup.sql
+```
+
 
 # Endpoints
 
@@ -176,3 +242,5 @@ Permite administrar productos, clientes y ventas, incluyendo control de stock, c
 * Control automático de stock en operaciones de venta
 * Endpoints orientados a lógica de negocio
 * Contenerización con Docker para despliegue y ejecución del entorno
+* Integración completa con Docker y Docker Compose
+* Persistencia y gestión relacional con MySQL
