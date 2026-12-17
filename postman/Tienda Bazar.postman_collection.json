@@ -1,0 +1,864 @@
+{
+  "info": {
+    "_postman_id": "aed77341-b7eb-4aa8-9aea-afed7f7e4152",
+    "name": "Tienda Bazar",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52073516",
+    "_collection_link": "https://go.postman.co/collection/52073516-aed77341-b7eb-4aa8-9aea-afed7f7e4152?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Cliente",
+      "item": [
+        {
+          "name": "Crear",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\":\"Pepe\",\r\n    \"apellido\":\"Galle\",\r\n    \"dni\":\"1265478\"\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localClienteUrl}}/crear",
+              "host": [
+                "{{localClienteUrl}}"
+              ],
+              "path": [
+                "crear"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TraerTodos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localClienteUrl}}",
+              "host": [
+                "{{localClienteUrl}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TraerUnCliente",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localClienteUrl}}/4",
+              "host": [
+                "{{localClienteUrl}}"
+              ],
+              "path": [
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Editar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id_cliente\": 4,\r\n    \"nombre\": \"Alfredo\",\r\n    \"apellido\": \"Galle\",\r\n    \"dni\": \"1265478\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localClienteUrl}}/editar/4",
+              "host": [
+                "{{localClienteUrl}}"
+              ],
+              "path": [
+                "editar",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{localClienteUrl}}/eliminar/5",
+              "host": [
+                "{{localClienteUrl}}"
+              ],
+              "path": [
+                "eliminar",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Producto",
+      "item": [
+        {
+          "name": "Crear",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\":\"Arroz\",\r\n    \"marca\":\"Parch\",\r\n    \"costo\":5.00,\r\n    \"cantidad_disponible\":4.5\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localProductoUrl}}/crear",
+              "host": [
+                "{{localProductoUrl}}"
+              ],
+              "path": [
+                "crear"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TraerTodos",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\":\"Fideos\",\r\n    \"marca\":\"Eche\",\r\n    \"costo\":4.00,\r\n    \"cantidad_disponible\":25\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localProductoUrl}}",
+              "host": [
+                "{{localProductoUrl}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TraerUnProducto",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localProductoUrl}}/4",
+              "host": [
+                "{{localProductoUrl}}"
+              ],
+              "path": [
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Editar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n        \"nombre\": \"Cerveza\",\r\n        \"marca\": \"ABC\",\r\n        \"costo\": 2.5,\r\n        \"cantidad_disponible\": 22.0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localProductoUrl}}/editar/1",
+              "host": [
+                "{{localProductoUrl}}"
+              ],
+              "path": [
+                "editar",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\":\"Fideos\",\r\n    \"marca\":\"Eche\",\r\n    \"costo\":4.00,\r\n    \"cantidad_disponible\":25\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localProductoUrl}}/eliminar/6",
+              "host": [
+                "{{localProductoUrl}}"
+              ],
+              "path": [
+                "eliminar",
+                "6"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "FaltaStock",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\":\"Fideos\",\r\n    \"marca\":\"Eche\",\r\n    \"costo\":4.00,\r\n    \"cantidad_disponible\":25\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localProductoUrl}}/falta_Stock",
+              "host": [
+                "{{localProductoUrl}}"
+              ],
+              "path": [
+                "falta_Stock"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Venta",
+      "item": [
+        {
+          "name": "Crear",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"fecha_venta\":\"2026-04-30\",\r\n    \"unCliente\":{\r\n        \"id_cliente\": 1,\r\n        \"nombre\": \"Juan\",\r\n        \"apellido\": \"Mendez\",\r\n        \"dni\": \"45684234\"\r\n        },\r\n    \"listaProductos\":[\r\n        {\"nombreProducto\": \"Arroz2\",\r\n        \"cantProducto\": 2.0 }\r\n    ]\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localVentaUrl}}/crear",
+              "host": [
+                "{{localVentaUrl}}"
+              ],
+              "path": [
+                "crear"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TraerTodos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localVentaUrl}}",
+              "host": [
+                "{{localVentaUrl}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TraerUnaVenta",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localVentaUrl}}/4",
+              "host": [
+                "{{localVentaUrl}}"
+              ],
+              "path": [
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Editar",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n        \"codigo_venta\": 8,\r\n        \"fecha_venta\": \"2026-04-30\",\r\n        \"listaProductos\": [\r\n            {\r\n                \"id\": 8,\r\n                \"nombreProducto\": \"Arroz2\",\r\n                \"cantProducto\": 1.5\r\n            }\r\n        ],\r\n        \"unCliente\": {\r\n            \"id_cliente\": 1,\r\n            \"nombre\": \"Juan\",\r\n            \"apellido\": \"Mendez\",\r\n            \"dni\": \"45684234\"\r\n        }\r\n    }\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{localVentaUrl}}/editar/8",
+              "host": [
+                "{{localVentaUrl}}"
+              ],
+              "path": [
+                "editar",
+                "8"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{localVentaUrl}}/eliminar/7",
+              "host": [
+                "{{localVentaUrl}}"
+              ],
+              "path": [
+                "eliminar",
+                "7"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ListaProductosUnaVenta",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localVentaUrl}}/productos/3",
+              "host": [
+                "{{localVentaUrl}}"
+              ],
+              "path": [
+                "productos",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "VentasDeUnDia",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localVentaUrl}}/fecha/2026-04-27",
+              "host": [
+                "{{localVentaUrl}}"
+              ],
+              "path": [
+                "fecha",
+                "2026-04-27"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "MontoMasAlto",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{localVentaUrl}}/mayor_venta",
+              "host": [
+                "{{localVentaUrl}}"
+              ],
+              "path": [
+                "mayor_venta"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Prueba Docker",
+      "item": [
+        {
+          "name": "ProductoDocker",
+          "item": [
+            {
+              "name": "Crear",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"nombre\":\"Arroz\",\r\n    \"marca\":\"Parch\",\r\n    \"costo\":5.00,\r\n    \"cantidad_disponible\":4.5\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerProductoUrl}}/crear",
+                  "host": [
+                    "{{dockerProductoUrl}}"
+                  ],
+                  "path": [
+                    "crear"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "TraerTodos",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"nombre\":\"Fideos\",\r\n    \"marca\":\"Eche\",\r\n    \"costo\":4.00,\r\n    \"cantidad_disponible\":25\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerProductoUrl}}",
+                  "host": [
+                    "{{dockerProductoUrl}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "TraerUnProducto",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerProductoUrl}}/4",
+                  "host": [
+                    "{{dockerProductoUrl}}"
+                  ],
+                  "path": [
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Editar",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n        \"nombre\": \"Cerveza\",\r\n        \"marca\": \"ABC\",\r\n        \"costo\": 2.5,\r\n        \"cantidad_disponible\": 22.0\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerProductoUrl}}/editar/1",
+                  "host": [
+                    "{{dockerProductoUrl}}"
+                  ],
+                  "path": [
+                    "editar",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Eliminar",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"nombre\":\"Fideos\",\r\n    \"marca\":\"Eche\",\r\n    \"costo\":4.00,\r\n    \"cantidad_disponible\":25\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerProductoUrl}}/eliminar/6",
+                  "host": [
+                    "{{dockerProductoUrl}}"
+                  ],
+                  "path": [
+                    "eliminar",
+                    "6"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "FaltaStock",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"nombre\":\"Fideos\",\r\n    \"marca\":\"Eche\",\r\n    \"costo\":4.00,\r\n    \"cantidad_disponible\":25\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "text"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerProductoUrl}}/falta_Stock",
+                  "host": [
+                    "{{dockerProductoUrl}}"
+                  ],
+                  "path": [
+                    "falta_Stock"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "VentaDocker",
+          "item": [
+            {
+              "name": "Crear",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"fecha_venta\":\"2026-04-30\",\r\n    \"unCliente\":{\r\n        \"id_cliente\": 1,\r\n        \"nombre\": \"Juan\",\r\n        \"apellido\": \"Mendez\",\r\n        \"dni\": \"45684234\"\r\n        },\r\n    \"listaProductos\":[\r\n        {\"nombreProducto\": \"Arroz2\",\r\n        \"cantProducto\": 2.0 }\r\n    ]\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerVentaUrl}}/crear",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ],
+                  "path": [
+                    "crear"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "TraerTodos",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerVentaUrl}}",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "TraerUnaVenta",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerVentaUrl}}/4",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ],
+                  "path": [
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Editar",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n        \"codigo_venta\": 8,\r\n        \"fecha_venta\": \"2026-04-30\",\r\n        \"listaProductos\": [\r\n            {\r\n                \"id\": 8,\r\n                \"nombreProducto\": \"Arroz2\",\r\n                \"cantProducto\": 1.5\r\n            }\r\n        ],\r\n        \"unCliente\": {\r\n            \"id_cliente\": 1,\r\n            \"nombre\": \"Juan\",\r\n            \"apellido\": \"Mendez\",\r\n            \"dni\": \"45684234\"\r\n        }\r\n    }\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerVentaUrl}}/editar/8",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ],
+                  "path": [
+                    "editar",
+                    "8"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Eliminar",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerVentaUrl}}/eliminar/7",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ],
+                  "path": [
+                    "eliminar",
+                    "7"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "ListaProductosUnaVenta",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerVentaUrl}}/productos/3",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ],
+                  "path": [
+                    "productos",
+                    "3"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "VentasDeUnDia",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerVentaUrl}}/fecha/2026-04-28",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ],
+                  "path": [
+                    "fecha",
+                    "2026-04-28"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "MontoMasAlto",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerVentaUrl}}/mayor_venta",
+                  "host": [
+                    "{{dockerVentaUrl}}"
+                  ],
+                  "path": [
+                    "mayor_venta"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "ClienteDocker",
+          "item": [
+            {
+              "name": "Crear",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"nombre\":\"Pepe\",\r\n    \"apellido\":\"Galle\",\r\n    \"dni\":\"1265478\"\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerClienteUrl}}/crear",
+                  "host": [
+                    "{{dockerClienteUrl}}"
+                  ],
+                  "path": [
+                    "crear"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "TraerTodos",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerClienteUrl}}",
+                  "host": [
+                    "{{dockerClienteUrl}}"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "TraerUnCliente",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerClienteUrl}}/4",
+                  "host": [
+                    "{{dockerClienteUrl}}"
+                  ],
+                  "path": [
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Editar",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"id_cliente\": 4,\r\n    \"nombre\": \"Alfredo\",\r\n    \"apellido\": \"Galle\",\r\n    \"dni\": \"1265478\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{dockerClienteUrl}}/editar/4",
+                  "host": [
+                    "{{dockerClienteUrl}}"
+                  ],
+                  "path": [
+                    "editar",
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Eliminar",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{dockerClienteUrl}}/eliminar/5",
+                  "host": [
+                    "{{dockerClienteUrl}}"
+                  ],
+                  "path": [
+                    "eliminar",
+                    "5"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+services:
+  bazar:
+    build: ./
+    mem_limit: 512m
+    ports:
+      - "8081:8080"
+    environment:
+      DB_URL: jdbc:mysql://bazarImage:3306/bazar?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+    restart: always
+    depends_on:
+      bazarImage:
+        condition: service_healthy
+
+  bazarImage:
+    image: mysql:8.0.33
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+      MYSQL_DATABASE: bazar
+    restart: always
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-p${DB_PASSWORD}"]
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+    volumes:
+      - ./database/bazar.sql:/docker-entrypoint-initdb.d/bazar.sql:ro
