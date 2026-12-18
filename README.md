@@ -206,7 +206,6 @@ Las relaciones se implementan mediante anotaciones JPA, utilizando `@OneToMany` 
 
 ## 🧠 Conceptos y prácticas aplicadas
 
-<<<<<<< HEAD
 * Java
 * Maven
 * Docker
@@ -279,7 +278,6 @@ mysql -u root -p bazar < /backup.sql
 
 =======
 Durante el desarrollo se aplicaron distintos patrones y conceptos de diseño orientados a mejorar la organización, mantenibilidad y reutilización del código.
->>>>>>> 5eee149 (Actualizacion README y documentacion)
 
 ### Builder
 
@@ -608,7 +606,7 @@ La colección de Postman utiliza variables independientes para facilitar las pru
 * Contenerización con Docker para despliegue y ejecución del entorno
 * Integración completa con Docker y Docker Compose
 * Persistencia y gestión relacional con MySQL
-=======
+
 **Configuración local:**
 
 ```text
@@ -649,25 +647,25 @@ A continuación se presentan algunas pruebas realizadas mediante Postman para de
 
 Consulta de todos los productos registrados en el sistema.
 
-![Consulta de productos](/screenshots/productos.png)
-![Consulta de productos](/screenshots/productos(2).png)
+![Consulta de productos](/screenshots/Productos.png)
+![Consulta de productos](/screenshots/Productos(2).png)
 
 ### Clientes
 
 Consulta de todos los clientes registrados.
 
-![Consulta de clientes](/screenshots/clientes.png)
-![Consulta de clientes](/screenshots/clientes(2).png)
+![Consulta de clientes](/screenshots/Clientes.png)
+![Consulta de clientes](/screenshots/Clientes(2).png)
 
 ### Ventas
 
 Consulta de todas las ventas realizadas, incluyendo sus respectivos datos.
 
-![Consulta de ventas](/screenshots/ventas.png)
-![Consulta de ventas](/screenshots/ventas(2).png)
-![Consulta de ventas](/screenshots/ventas(3).png)
-![Consulta de ventas](/screenshots/ventas(4).png)
-![Consulta de ventas](/screenshots/ventas(5).png)
+![Consulta de ventas](/screenshots/Ventas.png)
+![Consulta de ventas](/screenshots/Ventas(2).png)
+![Consulta de ventas](/screenshots/Ventas(3).png)
+![Consulta de ventas](/screenshots/Ventas(4).png)
+![Consulta de ventas](/screenshots/Ventas(5).png)
 
 ### Consultas comerciales
 
@@ -705,5 +703,3 @@ Desarrollador Backend enfocado en Java, Spring Boot y desarrollo de APIs REST.
 - **GitHub:** [MassonNicolas44](https://github.com/MassonNicolas44)
 - **LinkedIn:** [Nicolas Masson](https://www.linkedin.com/in/masson-nicolas/)
 
----
->>>>>>> 5eee149 (Actualizacion README y documentacion)
